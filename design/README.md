@@ -1,9 +1,15 @@
 # Design
 
-Submissions for design issues go in your own folder:
+## Current designs
 
-- `design/logo/prakhar81980/` (Issue #2)
-- `design/controller-screens/PRAVIN-952006/` (Issue #24)
-- `design/host-screens/NotAditya01/` (Issue #23)
+| Area | Folder | Issue |
+|---|---|---|
+| Logo | [`logo/prakhar81980/`](logo/prakhar81980/) | #2 |
+| Controller screens | [`controller-screens/PRAVIN-952006/`](controller-screens/PRAVIN-952006/) | #24 |
+| Host screens | [`host-screens/NotAditya01/`](host-screens/NotAditya01/) | #23 |
 
-Each folder needs PNG exports and a `design.txt` with the view-only design link, HEX colours and fonts.
+A design is a reference. It does not mean the screen is built.
+
+## Submissions
+
+Submissions for design issues go in your own folder. Each folder needs PNG exports and a `design.txt` with the view-only design link, HEX colours and fonts.
