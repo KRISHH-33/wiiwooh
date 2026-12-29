@@ -10,7 +10,7 @@
 
 Fork the repo, then clone **your fork**:
 ```bash
-git clone https://github.com/<your-username>/wiiwooh.git
+git clone [https://github.com/](https://github.com/)<your-username>/wiiwooh.git
 cd wiiwooh
 npm ci
 ```
@@ -25,6 +25,8 @@ This starts the room server (port 3001) and the web app (port 5173).
 | Page | URL |
 |---|---|
 | Host screen | `https://localhost:5173/host` |
+| Phone controller | `https://localhost:5173/play` |
+| Controller test page | `https://localhost:5173/dev/controller` |
 | Mock controller (no phone) | `https://localhost:5173/dev/mock` |
 | Host with fake players | `https://localhost:5173/host?mock=1` |
 
@@ -40,6 +42,9 @@ Without certificates the app falls back to plain `http://`. That is fine for `/h
 | Fire | Click |
 | Swing | Space (direction from your last mouse movement) |
 | Switch player | Keys 1 to 4 |
+| Placeholder | Key P |
+| Fruit Slash | Key F |
+| Target Rush | Key T |
 
 Most game and UI issues can be finished without ever touching a phone.
 
@@ -67,7 +72,7 @@ Phone motion sensors only work on HTTPS. We use mkcert to make a certificate you
 5. Restart `npm run dev` and check that the terminal shows an `https://` address.
 6. **Test motion:** on your phone, open `https://<your-LAN-IP>:5173/motion-test.html`, tap **Enable Motion**, and tilt the phone. `Secure context` should be `true` and the values should change.
 
-> The phone controller (`/play`) is still being built, so scanning the QR code on `/host` only shows a placeholder for now.
+> `/play` is a basic controller, and the full game loop is not connected.
 If the QR shows the wrong IP, start with an override: `HOST_IP=192.168.1.23 npm run dev` (PowerShell: `$env:HOST_IP="192.168.1.23"; npm run dev`).
 
 Your IP changes when you switch networks. Re-run step 3 with the new IP.
